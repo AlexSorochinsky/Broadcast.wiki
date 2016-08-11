@@ -2,9 +2,7 @@ Welcome to the Broadcast wiki!
 
 Typical usage:
 
-`Broadcast.on("My Event Name", function() {`
-  `console.log("My Event Name subscriber 1");`
-`}, this);`
+`Broadcast.on("My Event Name", function() {}, this);`
 
 `Broadcast.call("My Event Name");`
 
